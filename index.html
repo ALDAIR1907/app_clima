@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Aplicación del clima en tiempo real con OpenWeatherMap API">
+    <meta name="author" content="Tu Nombre">
+    <title>WeatherApp - Clima en tiempo real</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🌤️ Clima App</h1>
+            <p class="subtitle">Información meteorológica actualizada</p>
+        </header>
+
+        <main>
+            <div class="search-section">
+                <div class="search-box">
+                    <input 
+                        type="text" 
+                        id="cityInput" 
+                        placeholder="Ej: Lima, Madrid, Tokyo"
+                        aria-label="Nombre de la ciudad"
+                    >
+                    <button id="searchBtn">Buscar</button>
+                </div>
+                
+                <div id="loadingIndicator" class="loading hidden">
+                    <div class="spinner"></div>
+                    <span>Cargando datos...</span>
+                </div>
+
+                <div id="errorMessage" class="error hidden"></div>
+                <div id="weatherContent"></div>
+            </div>
+
+            <section class="suggestions">
+                <h2>🌍 Ciudades populares</h2>
+                <div class="city-buttons" id="cityButtons">
+                    <!-- Los botones se generan con JavaScript -->
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>Datos proporcionados por <a href="https://openweathermap.org" target="_blank" rel="noopener noreferrer">OpenWeatherMap</a></p>
+        </footer>
+    </div>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
